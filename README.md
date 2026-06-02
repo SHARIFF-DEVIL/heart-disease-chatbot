@@ -137,6 +137,6 @@ Add project screenshots here.
 
 Mohammed Shabar
 
-SSRM Institute of Science and Technology
+SRM Institute of Science and Technology
 
 Electronics and Communication Engineering - Data Science
